@@ -1,0 +1,817 @@
+{
+  "author": "MU JIAN",
+  "last_modified_by": "MU JIAN",
+  "executed_at_utc": "2026-12-07T18:02:30.088110+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "name": "preview_unsigned_and_fixed_ten_units",
+      "passed": true
+    },
+    {
+      "name": "duplicate_confirmation_does_not_buy_twice",
+      "passed": true
+    },
+    {
+      "name": "pack_delivery_recovery_preserves_transaction_and_fee",
+      "passed": true
+    },
+    {
+      "name": "purchase_grants_ten_rights_without_extra_data",
+      "passed": true
+    },
+    {
+      "name": "lost_use_response_recovers_original_id_without_extra_unit",
+      "passed": true
+    },
+    {
+      "name": "repeated_call_id_returns_original_result",
+      "passed": true
+    },
+    {
+      "name": "explicit_call_2_succeeds",
+      "passed": true
+    },
+    {
+      "name": "explicit_call_3_succeeds",
+      "passed": true
+    },
+    {
+      "name": "explicit_call_4_succeeds",
+      "passed": true
+    },
+    {
+      "name": "explicit_call_5_succeeds",
+      "passed": true
+    },
+    {
+      "name": "explicit_call_6_succeeds",
+      "passed": true
+    },
+    {
+      "name": "explicit_call_7_succeeds",
+      "passed": true
+    },
+    {
+      "name": "explicit_call_8_succeeds",
+      "passed": true
+    },
+    {
+      "name": "explicit_call_9_succeeds",
+      "passed": true
+    },
+    {
+      "name": "explicit_call_10_succeeds",
+      "passed": true
+    },
+    {
+      "name": "eleventh_unique_call_rejected",
+      "passed": true
+    },
+    {
+      "name": "ten_calls_do_not_add_chain_transactions",
+      "passed": true
+    },
+    {
+      "name": "bill_matches_wallet_and_merchant_deltas",
+      "passed": true
+    },
+    {
+      "name": "comparison_has_equal_service_quantity_and_price",
+      "passed": true
+    },
+    {
+      "name": "pack_lowers_measured_local_purchase_gas",
+      "passed": true
+    },
+    {
+      "name": "csv_contains_one_purchase",
+      "passed": true
+    }
+  ],
+  "mode": "local-evm",
+  "transport": "real loopback HTTP",
+  "public_transactions_sent": 0,
+  "live_model_calls": 0,
+  "single_payment_baseline": {
+    "successful_calls": 10,
+    "payment_transactions": 10,
+    "unit_price_wei": "1000000000000000",
+    "total_price_wei": "10000000000000000",
+    "gas_fees": {
+      "total_fee_wei": "870850000000000",
+      "total_fee_eth": "0.000870850000000000",
+      "known_fee_wei": "870850000000000",
+      "known_fee_eth": "0.000870850000000000",
+      "complete": true,
+      "transaction_count": 10,
+      "reverted_transaction_count": 0,
+      "by_payer": [
+        {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "total_fee_wei": "870850000000000",
+          "total_fee_eth": "0.000870850000000000",
+          "known_fee_wei": "870850000000000",
+          "known_fee_eth": "0.000870850000000000",
+          "complete": true,
+          "transaction_count": 10,
+          "reverted_transaction_count": 0
+        }
+      ],
+      "currency": "test ETH"
+    },
+    "gas_balance_delta_wei": "870850000000000",
+    "gas_price_wei": "1000000000",
+    "transactions": [
+      {
+        "status": 200,
+        "transaction_hash": "0xab6c1b04d14224b760987d8978a1b3311940fb4ee81bc0d0098eb3293cc67de4",
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 102475,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "102475000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "102475000000000",
+          "total_fee_eth": "0.000102475000000000",
+          "known_fee_wei": "102475000000000",
+          "known_fee_eth": "0.000102475000000000",
+          "complete": true,
+          "missing_components": [],
+          "currency": "test ETH",
+          "network": "local-evm",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      },
+      {
+        "status": 200,
+        "transaction_hash": "0xca986e9adfe913a216f06a0e3bd127829baae23ee8b7fe28d64e8370e771d416",
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 85375,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "85375000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "85375000000000",
+          "total_fee_eth": "0.000085375000000000",
+          "known_fee_wei": "85375000000000",
+          "known_fee_eth": "0.000085375000000000",
+          "complete": true,
+          "missing_components": [],
+          "currency": "test ETH",
+          "network": "local-evm",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      },
+      {
+        "status": 200,
+        "transaction_hash": "0x50959714b65d6525c5055962f3e501157583dd737046c730768a4a740632fa7d",
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 85375,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "85375000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "85375000000000",
+          "total_fee_eth": "0.000085375000000000",
+          "known_fee_wei": "85375000000000",
+          "known_fee_eth": "0.000085375000000000",
+          "complete": true,
+          "missing_components": [],
+          "currency": "test ETH",
+          "network": "local-evm",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      },
+      {
+        "status": 200,
+        "transaction_hash": "0xa5a27b34cfc8859240d164e9d1a46d48fbb4f4e3b7af5bcc42b7e48acc865340",
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 85375,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "85375000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "85375000000000",
+          "total_fee_eth": "0.000085375000000000",
+          "known_fee_wei": "85375000000000",
+          "known_fee_eth": "0.000085375000000000",
+          "complete": true,
+          "missing_components": [],
+          "currency": "test ETH",
+          "network": "local-evm",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      },
+      {
+        "status": 200,
+        "transaction_hash": "0xe05a35af32426699f161765abaf498cd03b5de71ac8a2d8d87d31bec6afe74d4",
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 85375,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "85375000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "85375000000000",
+          "total_fee_eth": "0.000085375000000000",
+          "known_fee_wei": "85375000000000",
+          "known_fee_eth": "0.000085375000000000",
+          "complete": true,
+          "missing_components": [],
+          "currency": "test ETH",
+          "network": "local-evm",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      },
+      {
+        "status": 200,
+        "transaction_hash": "0x62035847c53641724c12661d82464b9757e2b9ef4b498c6c4e7a2e220c71d2e6",
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 85375,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "85375000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "85375000000000",
+          "total_fee_eth": "0.000085375000000000",
+          "known_fee_wei": "85375000000000",
+          "known_fee_eth": "0.000085375000000000",
+          "complete": true,
+          "missing_components": [],
+          "currency": "test ETH",
+          "network": "local-evm",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      },
+      {
+        "status": 200,
+        "transaction_hash": "0x9622ef3080ce21157c5d0497039cf9f42ce068667c823cdc4237b45ae02f5231",
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 85375,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "85375000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "85375000000000",
+          "total_fee_eth": "0.000085375000000000",
+          "known_fee_wei": "85375000000000",
+          "known_fee_eth": "0.000085375000000000",
+          "complete": true,
+          "missing_components": [],
+          "currency": "test ETH",
+          "network": "local-evm",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      },
+      {
+        "status": 200,
+        "transaction_hash": "0x4e00e645f771d5c7899177bfc20524ff24c91b308c04e6d8f2d66118bf03616b",
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 85375,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "85375000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "85375000000000",
+          "total_fee_eth": "0.000085375000000000",
+          "known_fee_wei": "85375000000000",
+          "known_fee_eth": "0.000085375000000000",
+          "complete": true,
+          "missing_components": [],
+          "currency": "test ETH",
+          "network": "local-evm",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      },
+      {
+        "status": 200,
+        "transaction_hash": "0x891d462d39a913fa7da5524ea8598e7b785956fb6151ac8862c259565d1f11fe",
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 85375,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "85375000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "85375000000000",
+          "total_fee_eth": "0.000085375000000000",
+          "known_fee_wei": "85375000000000",
+          "known_fee_eth": "0.000085375000000000",
+          "complete": true,
+          "missing_components": [],
+          "currency": "test ETH",
+          "network": "local-evm",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      },
+      {
+        "status": 200,
+        "transaction_hash": "0x22ab6fce04c93857087bf29087bf86ea88d5d06238068738fe64b12a7bd68ef2",
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 85375,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "85375000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "85375000000000",
+          "total_fee_eth": "0.000085375000000000",
+          "known_fee_wei": "85375000000000",
+          "known_fee_eth": "0.000085375000000000",
+          "complete": true,
+          "missing_components": [],
+          "currency": "test ETH",
+          "network": "local-evm",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      }
+    ]
+  },
+  "prepaid": {
+    "successful_calls": 10,
+    "payment_transactions": 1,
+    "total_price_wei": "10000000000000000",
+    "gas_fee_wei": "102463000000000",
+    "amortized_gas_per_used_call_wei": "10246300000000",
+    "history": {
+      "rows": [
+        {
+          "purchase_id": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+          "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+          "transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "payment_amount_wei": "10000000000000000",
+          "payment_amount_eth": "0.010000000000000000",
+          "amount_source": "transaction.input",
+          "state": "delivered",
+          "chain_status": "confirmed",
+          "created_at": "2026-12-07T18:02:29+00:00",
+          "block_number": 3,
+          "receipt_status": 1,
+          "gas_fee": {
+            "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+            "gas_used": 102463,
+            "effective_gas_price_wei": "1000000000",
+            "execution_fee_wei": "102463000000000",
+            "l1_data_fee_wei": "0",
+            "operator_fee_wei": "0",
+            "total_fee_wei": "102463000000000",
+            "total_fee_eth": "0.000102463000000000",
+            "known_fee_wei": "102463000000000",
+            "known_fee_eth": "0.000102463000000000",
+            "complete": true,
+            "missing_components": [],
+            "network": "local-evm",
+            "currency": "test ETH",
+            "fee_sources": {
+              "payer_address": "receipt.from",
+              "effective_gas_price_wei": "receipt.effectiveGasPrice",
+              "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+              "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+              "operator_fee_wei": "local_evm_has_no_rollup_fees"
+            }
+          }
+        }
+      ],
+      "gas_fees": {
+        "total_fee_wei": "102463000000000",
+        "total_fee_eth": "0.000102463000000000",
+        "known_fee_wei": "102463000000000",
+        "known_fee_eth": "0.000102463000000000",
+        "complete": true,
+        "transaction_count": 1,
+        "reverted_transaction_count": 0,
+        "by_payer": [
+          {
+            "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+            "total_fee_wei": "102463000000000",
+            "total_fee_eth": "0.000102463000000000",
+            "known_fee_wei": "102463000000000",
+            "known_fee_eth": "0.000102463000000000",
+            "complete": true,
+            "transaction_count": 1,
+            "reverted_transaction_count": 0
+          }
+        ],
+        "currency": "test ETH"
+      },
+      "purchase_total_wei": "10000000000000000",
+      "purchase_total_eth": "0.010000000000000000",
+      "known_purchase_total_wei": "10000000000000000",
+      "known_purchase_total_eth": "0.010000000000000000",
+      "purchase_total_complete": true,
+      "confirmed_purchase_count": 1,
+      "unverified_transaction_count": 0,
+      "transaction_count": 1,
+      "currency": "test ETH",
+      "timezone": "UTC",
+      "scope": "This Agent journal only; confirmed API purchase amounts and transaction gas; excludes Principal deployment, grant, revoke and refund fees."
+    },
+    "usage_history": [
+      {
+        "transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+        "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+        "request_id": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "state": "completed",
+        "created_at": 1796666549,
+        "status": 200,
+        "last_result": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "pack": {
+              "purchase_transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+              "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+              "agent": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+              "units": 10,
+              "used": 1,
+              "remaining": 9,
+              "unit_price_wei": "1000000000000000",
+              "total_price_wei": "10000000000000000"
+            },
+            "request_id": "0x0000000000000000000000000000000000000000000000000000000000000001",
+            "data": {
+              "service": "Synthetic market insight API",
+              "symbol": "DEMO",
+              "signal": "HOLD",
+              "summary": "Synthetic prepaid demonstration data; no external market feed."
+            }
+          }
+        }
+      },
+      {
+        "transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+        "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+        "request_id": "0x0000000000000000000000000000000000000000000000000000000000000002",
+        "state": "completed",
+        "created_at": 1796666549,
+        "status": 200,
+        "last_result": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "pack": {
+              "purchase_transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+              "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+              "agent": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+              "units": 10,
+              "used": 2,
+              "remaining": 8,
+              "unit_price_wei": "1000000000000000",
+              "total_price_wei": "10000000000000000"
+            },
+            "request_id": "0x0000000000000000000000000000000000000000000000000000000000000002",
+            "data": {
+              "service": "Synthetic market insight API",
+              "symbol": "DEMO",
+              "signal": "HOLD",
+              "summary": "Synthetic prepaid demonstration data; no external market feed."
+            }
+          }
+        }
+      },
+      {
+        "transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+        "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+        "request_id": "0x0000000000000000000000000000000000000000000000000000000000000003",
+        "state": "completed",
+        "created_at": 1796666549,
+        "status": 200,
+        "last_result": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "pack": {
+              "purchase_transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+              "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+              "agent": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+              "units": 10,
+              "used": 3,
+              "remaining": 7,
+              "unit_price_wei": "1000000000000000",
+              "total_price_wei": "10000000000000000"
+            },
+            "request_id": "0x0000000000000000000000000000000000000000000000000000000000000003",
+            "data": {
+              "service": "Synthetic market insight API",
+              "symbol": "DEMO",
+              "signal": "HOLD",
+              "summary": "Synthetic prepaid demonstration data; no external market feed."
+            }
+          }
+        }
+      },
+      {
+        "transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+        "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+        "request_id": "0x0000000000000000000000000000000000000000000000000000000000000004",
+        "state": "completed",
+        "created_at": 1796666549,
+        "status": 200,
+        "last_result": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "pack": {
+              "purchase_transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+              "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+              "agent": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+              "units": 10,
+              "used": 4,
+              "remaining": 6,
+              "unit_price_wei": "1000000000000000",
+              "total_price_wei": "10000000000000000"
+            },
+            "request_id": "0x0000000000000000000000000000000000000000000000000000000000000004",
+            "data": {
+              "service": "Synthetic market insight API",
+              "symbol": "DEMO",
+              "signal": "HOLD",
+              "summary": "Synthetic prepaid demonstration data; no external market feed."
+            }
+          }
+        }
+      },
+      {
+        "transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+        "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+        "request_id": "0x0000000000000000000000000000000000000000000000000000000000000005",
+        "state": "completed",
+        "created_at": 1796666549,
+        "status": 200,
+        "last_result": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "pack": {
+              "purchase_transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+              "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+              "agent": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+              "units": 10,
+              "used": 5,
+              "remaining": 5,
+              "unit_price_wei": "1000000000000000",
+              "total_price_wei": "10000000000000000"
+            },
+            "request_id": "0x0000000000000000000000000000000000000000000000000000000000000005",
+            "data": {
+              "service": "Synthetic market insight API",
+              "symbol": "DEMO",
+              "signal": "HOLD",
+              "summary": "Synthetic prepaid demonstration data; no external market feed."
+            }
+          }
+        }
+      },
+      {
+        "transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+        "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+        "request_id": "0x0000000000000000000000000000000000000000000000000000000000000006",
+        "state": "completed",
+        "created_at": 1796666549,
+        "status": 200,
+        "last_result": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "pack": {
+              "purchase_transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+              "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+              "agent": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+              "units": 10,
+              "used": 6,
+              "remaining": 4,
+              "unit_price_wei": "1000000000000000",
+              "total_price_wei": "10000000000000000"
+            },
+            "request_id": "0x0000000000000000000000000000000000000000000000000000000000000006",
+            "data": {
+              "service": "Synthetic market insight API",
+              "symbol": "DEMO",
+              "signal": "HOLD",
+              "summary": "Synthetic prepaid demonstration data; no external market feed."
+            }
+          }
+        }
+      },
+      {
+        "transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+        "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+        "request_id": "0x0000000000000000000000000000000000000000000000000000000000000007",
+        "state": "completed",
+        "created_at": 1796666549,
+        "status": 200,
+        "last_result": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "pack": {
+              "purchase_transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+              "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+              "agent": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+              "units": 10,
+              "used": 7,
+              "remaining": 3,
+              "unit_price_wei": "1000000000000000",
+              "total_price_wei": "10000000000000000"
+            },
+            "request_id": "0x0000000000000000000000000000000000000000000000000000000000000007",
+            "data": {
+              "service": "Synthetic market insight API",
+              "symbol": "DEMO",
+              "signal": "HOLD",
+              "summary": "Synthetic prepaid demonstration data; no external market feed."
+            }
+          }
+        }
+      },
+      {
+        "transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+        "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+        "request_id": "0x0000000000000000000000000000000000000000000000000000000000000008",
+        "state": "completed",
+        "created_at": 1796666549,
+        "status": 200,
+        "last_result": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "pack": {
+              "purchase_transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+              "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+              "agent": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+              "units": 10,
+              "used": 8,
+              "remaining": 2,
+              "unit_price_wei": "1000000000000000",
+              "total_price_wei": "10000000000000000"
+            },
+            "request_id": "0x0000000000000000000000000000000000000000000000000000000000000008",
+            "data": {
+              "service": "Synthetic market insight API",
+              "symbol": "DEMO",
+              "signal": "HOLD",
+              "summary": "Synthetic prepaid demonstration data; no external market feed."
+            }
+          }
+        }
+      },
+      {
+        "transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+        "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+        "request_id": "0x0000000000000000000000000000000000000000000000000000000000000009",
+        "state": "completed",
+        "created_at": 1796666550,
+        "status": 200,
+        "last_result": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "pack": {
+              "purchase_transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+              "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+              "agent": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+              "units": 10,
+              "used": 9,
+              "remaining": 1,
+              "unit_price_wei": "1000000000000000",
+              "total_price_wei": "10000000000000000"
+            },
+            "request_id": "0x0000000000000000000000000000000000000000000000000000000000000009",
+            "data": {
+              "service": "Synthetic market insight API",
+              "symbol": "DEMO",
+              "signal": "HOLD",
+              "summary": "Synthetic prepaid demonstration data; no external market feed."
+            }
+          }
+        }
+      },
+      {
+        "transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+        "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+        "request_id": "0x000000000000000000000000000000000000000000000000000000000000000a",
+        "state": "completed",
+        "created_at": 1796666550,
+        "status": 200,
+        "last_result": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "pack": {
+              "purchase_transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+              "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+              "agent": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+              "units": 10,
+              "used": 10,
+              "remaining": 0,
+              "unit_price_wei": "1000000000000000",
+              "total_price_wei": "10000000000000000"
+            },
+            "request_id": "0x000000000000000000000000000000000000000000000000000000000000000a",
+            "data": {
+              "service": "Synthetic market insight API",
+              "symbol": "DEMO",
+              "signal": "HOLD",
+              "summary": "Synthetic prepaid demonstration data; no external market feed."
+            }
+          }
+        }
+      },
+      {
+        "transaction_hash": "0xe189e2a35a4ed96aafe1868e9d78336221d026e9310fd63f23f11ca13a7c6a1c",
+        "policy_id": "0xefc3827d2ae4b42f9a4ac2a3428b87132c723106572703b0b2e79014e20a18f7",
+        "request_id": "0x000000000000000000000000000000000000000000000000000000000000000b",
+        "state": "completed",
+        "created_at": 1796666550,
+        "status": 403,
+        "last_result": {
+          "status": 403,
+          "body": {
+            "error": {
+              "code": "PACK_EXHAUSTED",
+              "message": "No prepaid calls remain; a new pack requires a new authorized payment"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "gas_savings_wei": "768387000000000",
+  "gas_savings_percent": "88.23",
+  "limits": [
+    "Local Py-EVM synthetic gas and API prices; not a mainnet savings forecast.",
+    "Comparison includes purchase execution fees, excludes shared Principal setup and revoke/refund costs.",
+    "Unused package rights are prepaid merchant obligations; no merchant refund mechanism.",
+    "Merchant controls off-chain metering and delivery; signed requests and idempotency do not remove that trust.",
+    "Revocation blocks new payments; existing paid rights remain usable."
+  ]
+}

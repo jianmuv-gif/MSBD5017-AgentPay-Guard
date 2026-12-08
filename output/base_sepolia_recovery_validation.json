@@ -1,0 +1,27 @@
+{
+  "executed_at_utc": "2026-11-18T13:13:24.107256+00:00",
+  "mode": "base-sepolia-recovery-after-independent-benchmark",
+  "passed": true,
+  "checks": {
+    "rerun_exit_zero": true,
+    "five_checks_still_pass": true,
+    "same_transaction_hashes": true,
+    "role_nonces_unchanged": true,
+    "no_new_merchant_payment": true,
+    "historical_original_delta_preserved": true,
+    "historical_snapshot_reused": true
+  },
+  "before": {
+    "principal_nonce": 14,
+    "agent_nonce": 10,
+    "merchant_balance_wei": "8000000000000"
+  },
+  "after": {
+    "principal_nonce": 14,
+    "agent_nonce": 10,
+    "merchant_balance_wei": "8000000000000"
+  },
+  "historical_mainflow_merchant_delta_wei": "3000000000000",
+  "recovery_evidence": "output/base_sepolia_demo_recovery.json",
+  "failure_type": null
+}

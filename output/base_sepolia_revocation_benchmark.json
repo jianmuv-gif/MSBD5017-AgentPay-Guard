@@ -1,0 +1,187 @@
+{
+  "author": "MU JIAN",
+  "last_modified_by": "MU JIAN",
+  "executed_at_utc": "2026-11-18T13:08:05.554337+00:00",
+  "mode": "base-sepolia",
+  "status": "completed",
+  "passed": true,
+  "requested_samples": 5,
+  "samples": [
+    {
+      "policy_id": "0x4188426f2a5d96fcb81dbd7b91009fae60e726588da55851f65f7369c6a1f5f7",
+      "measured_at_utc": "2026-11-18T13:08:49.255187+00:00",
+      "reused_saved_measurement": false,
+      "remaining_before_revocation_wei": "1000000000000",
+      "price_wei": "1000000000000",
+      "spent_after_rejection_wei": "1000000000000",
+      "old_challenge_valid_before": true,
+      "old_challenge_call_rejected_after": true,
+      "old_challenge_check": "eth_call; no failed transaction broadcast",
+      "rejection_status": 403,
+      "challenge_status": 403,
+      "denial_stage": "quote",
+      "rejection_code": "REVOKED",
+      "revoke_to_inclusion_ms": 6335.4481,
+      "additional_confirmation_wait_ms": 628.4478,
+      "confirmed_to_rejected_quote_ms": 2780.7479,
+      "confirmations_observed": 32,
+      "transactions": [
+        "0xcb0e4b46fc07c8f05f198918a893399c5f9745f9aea1be69a9072dbd732155ac",
+        "0x64cf67e15a35886332e36f0f1527406d3878084006aa629984a47bb43e3fae61",
+        "0x30d248e5d5438ec7e789181fd9237b3405bbda9d989ee0ab1b0310983044f975"
+      ],
+      "passed": true
+    },
+    {
+      "policy_id": "0xbb154dc505fc640cca9205022d828bd1836eb2eedef97667c8991b5b9f295a14",
+      "measured_at_utc": "2026-11-18T13:09:30.169958+00:00",
+      "reused_saved_measurement": false,
+      "remaining_before_revocation_wei": "1000000000000",
+      "price_wei": "1000000000000",
+      "spent_after_rejection_wei": "1000000000000",
+      "old_challenge_valid_before": true,
+      "old_challenge_call_rejected_after": true,
+      "old_challenge_check": "eth_call; no failed transaction broadcast",
+      "rejection_status": 403,
+      "challenge_status": 403,
+      "denial_stage": "quote",
+      "rejection_code": "REVOKED",
+      "revoke_to_inclusion_ms": 8624.349,
+      "additional_confirmation_wait_ms": 827.9291,
+      "confirmed_to_rejected_quote_ms": 2203.6378,
+      "confirmations_observed": 39,
+      "transactions": [
+        "0x2e2c76be64abe463542051dc90385db13d67b65f6c281e71e08cd730903679ce",
+        "0x547a844d7112e43c7cf8964e0082d31a50cd86dcfb04f7fdbcb64325dcdcb58b",
+        "0xf7c6af14e5591d96579e361755bc3f9bbdb4c41caded8efa61e3a9e4e470fbbd"
+      ],
+      "passed": true
+    },
+    {
+      "policy_id": "0x096c88ebcb5e5d18dc7c54f3372a4f7de86a72cff185fa27c43e74bbfc038f3b",
+      "measured_at_utc": "2026-11-18T13:10:12.032092+00:00",
+      "reused_saved_measurement": false,
+      "remaining_before_revocation_wei": "1000000000000",
+      "price_wei": "1000000000000",
+      "spent_after_rejection_wei": "1000000000000",
+      "old_challenge_valid_before": true,
+      "old_challenge_call_rejected_after": true,
+      "old_challenge_check": "eth_call; no failed transaction broadcast",
+      "rejection_status": 403,
+      "challenge_status": 403,
+      "denial_stage": "quote",
+      "rejection_code": "REVOKED",
+      "revoke_to_inclusion_ms": 7332.1102,
+      "additional_confirmation_wait_ms": 641.1978,
+      "confirmed_to_rejected_quote_ms": 2589.31,
+      "confirmations_observed": 32,
+      "transactions": [
+        "0x59a209d4b04f0a074f49a83f984e0c97b9207361b252b1229642b4cb5516243a",
+        "0xc2a9530562798497612ec5c1fa9f97ccc924e70dfbcd5fffd9d9ff0136913e16",
+        "0x740f08e1e10a57781db6885d8f96850352d4f71071614858c53523c850a6bab0"
+      ],
+      "passed": true
+    },
+    {
+      "policy_id": "0xd28593a6bc7bbfa8211c26a3adc160516eb51f1d94a159d0a892d6f4e8c75107",
+      "measured_at_utc": "2026-11-18T13:10:53.562541+00:00",
+      "reused_saved_measurement": false,
+      "remaining_before_revocation_wei": "1000000000000",
+      "price_wei": "1000000000000",
+      "spent_after_rejection_wei": "1000000000000",
+      "old_challenge_valid_before": true,
+      "old_challenge_call_rejected_after": true,
+      "old_challenge_check": "eth_call; no failed transaction broadcast",
+      "rejection_status": 403,
+      "challenge_status": 403,
+      "denial_stage": "quote",
+      "rejection_code": "REVOKED",
+      "revoke_to_inclusion_ms": 5556.0643,
+      "additional_confirmation_wait_ms": 945.1745,
+      "confirmed_to_rejected_quote_ms": 3554.6972,
+      "confirmations_observed": 40,
+      "transactions": [
+        "0xd67d2e8fa5a3779e5704d6c70ca921ed4227b19bdcd1f394d8bcea06e7a7ee20",
+        "0x6fa099d2cecbf0b3d85d358f9fe26ae25a637ce4d7873d4f4fbd1ff48aee4c1b",
+        "0xefef6a18f676a34dea8aece5f098a63f4e07aac4e7bcc065b65b7238211d9e21"
+      ],
+      "passed": true
+    },
+    {
+      "policy_id": "0xc014886f80db66b2034e07160d2b2fd8b7f4ebdb7725a1951dd0e65d5e3b4123",
+      "measured_at_utc": "2026-11-18T13:11:37.658295+00:00",
+      "reused_saved_measurement": false,
+      "remaining_before_revocation_wei": "1000000000000",
+      "price_wei": "1000000000000",
+      "spent_after_rejection_wei": "1000000000000",
+      "old_challenge_valid_before": true,
+      "old_challenge_call_rejected_after": true,
+      "old_challenge_check": "eth_call; no failed transaction broadcast",
+      "rejection_status": 403,
+      "challenge_status": 403,
+      "denial_stage": "quote",
+      "rejection_code": "REVOKED",
+      "revoke_to_inclusion_ms": 6666.8062,
+      "additional_confirmation_wait_ms": 641.8763,
+      "confirmed_to_rejected_quote_ms": 3990.6903,
+      "confirmations_observed": 55,
+      "transactions": [
+        "0x3d3f5dcf153c9f7ef2fda464fb9215df24c292630cbf57984815e07489d033b1",
+        "0xbf55c87e24a1258b65f59d984da73170fd13e775ca19639ddedc21c2ca6268e8",
+        "0x941c1ea970ab121a7c467f3dcfe0e6c0fc3ea5ee387721cf4db7d5ed73dcf5ae"
+      ],
+      "passed": true
+    }
+  ],
+  "summary": {
+    "revoke_to_inclusion_ms": {
+      "count": 5,
+      "median_ms": 6666.8062,
+      "p95_ms": 8624.349,
+      "max_ms": 8624.349
+    },
+    "additional_confirmation_wait_ms": {
+      "count": 5,
+      "median_ms": 641.8763,
+      "p95_ms": 945.1745,
+      "max_ms": 945.1745
+    },
+    "confirmed_to_rejected_quote_ms": {
+      "count": 5,
+      "median_ms": 2780.7479,
+      "p95_ms": 3990.6903,
+      "max_ms": 3990.6903
+    }
+  },
+  "transport": "real loopback HTTP",
+  "gateway_component_has_signing_key": false,
+  "demo_orchestrator_holds_role_keys": true,
+  "roles_share_process": true,
+  "limits": [
+    "Inclusion metric includes preparation, signing, private checkpoint I/O, send and receipt wait.",
+    "Additional L2 confirmations are not Ethereum L1 finality.",
+    "Resumed incomplete timing intervals are excluded rather than reconstructed.",
+    "Local EVM confirmation blocks are explicitly mined in process and are not public-chain latency.",
+    "The post-revocation request is rejected at quote stage, before a new 402 or transaction."
+  ],
+  "source_sha256": {
+    "agentpay/chain_api.py": "36a464a736071a706848cacb9f0331f1750baa07e53a5ae4f375554e1d2fc787",
+    "agentpay/chain_client.py": "7cd4fd93273a961c211376881b9a876a40d01efec497a9d3086863de3ce1ec1b",
+    "agentpay/evm.py": "d62ac88f2962316e511042f1587861db6bae870297ab571388d61192975ad54d",
+    "agentpay/flow_journal.py": "8c12cba82f8778adef26c19fedbc0012a09ff68b79b5f7c9f86a2d1e51db9276",
+    "contracts/DelegatedPayments.sol": "645b28ea6f9e55703b373a7277eec335b42a6ec8473507021e9b727e35a53e24",
+    "scripts/benchmark_chain_revocation.py": "c3909592948a4e4da296e731d831e414a2d25098135964cc230a505a1d1c71e3"
+  },
+  "chain_id": 84532,
+  "contract": "0xE575F0c576a6c4644d4833471b5bC7bA4FcA6d61",
+  "reused_sample_count": 0,
+  "source_sha256_after": {
+    "agentpay/chain_api.py": "36a464a736071a706848cacb9f0331f1750baa07e53a5ae4f375554e1d2fc787",
+    "agentpay/chain_client.py": "7cd4fd93273a961c211376881b9a876a40d01efec497a9d3086863de3ce1ec1b",
+    "agentpay/evm.py": "d62ac88f2962316e511042f1587861db6bae870297ab571388d61192975ad54d",
+    "agentpay/flow_journal.py": "8c12cba82f8778adef26c19fedbc0012a09ff68b79b5f7c9f86a2d1e51db9276",
+    "contracts/DelegatedPayments.sol": "645b28ea6f9e55703b373a7277eec335b42a6ec8473507021e9b727e35a53e24",
+    "scripts/benchmark_chain_revocation.py": "c3909592948a4e4da296e731d831e414a2d25098135964cc230a505a1d1c71e3"
+  },
+  "source_stable_during_run": true
+}

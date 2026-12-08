@@ -1,0 +1,52 @@
+{
+  "author": "MU JIAN",
+  "last_modified_by": "MU JIAN",
+  "passed": true,
+  "scenarios": [
+    {
+      "scenario": "budget_limit",
+      "passed": true,
+      "checks": 19,
+      "transaction_count": 4,
+      "reverted_transaction_count": 0,
+      "total_fee_eth": "0.001308312000000000",
+      "complete": true
+    },
+    {
+      "scenario": "per_payment_limit",
+      "passed": true,
+      "checks": 16,
+      "transaction_count": 2,
+      "reverted_transaction_count": 0,
+      "total_fee_eth": "0.001120522000000000",
+      "complete": true
+    },
+    {
+      "scenario": "expired_policy",
+      "passed": true,
+      "checks": 18,
+      "transaction_count": 2,
+      "reverted_transaction_count": 0,
+      "total_fee_eth": "0.001120522000000000",
+      "complete": true
+    },
+    {
+      "scenario": "payment_first",
+      "passed": true,
+      "checks": 13,
+      "transaction_count": 5,
+      "reverted_transaction_count": 0,
+      "total_fee_eth": "0.001338360000000000",
+      "complete": true
+    },
+    {
+      "scenario": "revocation_first",
+      "passed": true,
+      "checks": 13,
+      "transaction_count": 4,
+      "reverted_transaction_count": 1,
+      "total_fee_eth": "0.001219928000000000",
+      "complete": true
+    }
+  ]
+}

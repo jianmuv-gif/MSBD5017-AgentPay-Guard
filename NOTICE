@@ -1,0 +1,17 @@
+AgentPay Guard, MSBD5017 final project
+Team members: Mu Jian and Chen Youyang
+Submission source packaging author and last modifier: MU JIAN
+
+This source snapshot was prepared from development commit
+e1e0c3b25fe5f533695b3d15438eeaf513ae1871 on 2026-12-08.
+Implementation and documentation used AI coding assistance. The human team
+remains responsible for review and submission. Individual workload is not
+asserted by this packaging notice.
+
+Existing source headers and SPDX identifiers are preserved. No new project-wide
+software license or permission grant is created by this packaging step. Consult
+the project owners before reuse beyond the course and any applicable existing
+file-level license terms.
+
+Historical public wallet addresses are transaction attribution, not private keys
+or proof of real-world identity. No production wallet credentials are included.

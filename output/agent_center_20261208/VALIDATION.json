@@ -1,0 +1,74 @@
+{
+  "author": "MU JIAN",
+  "last_modified_by": "MU JIAN",
+  "date_hong_kong": "2026-12-08",
+  "features": [
+    {
+      "name": "费用预览",
+      "complete": true
+    },
+    {
+      "name": "状态与恢复中心",
+      "complete": true
+    },
+    {
+      "name": "历史账单和CSV",
+      "complete": true
+    }
+  ],
+  "base_commit": "58d2c9a964eafb542013692e84565e9367790c1b",
+  "full_regression": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "349",
+    "time": "35.710",
+    "timestamp": "2026-12-08T01:24:39.410848+08:00"
+  },
+  "previous_test_count": 274,
+  "new_test_count": 75,
+  "http_checks_passed": 11,
+  "public_transactions_sent": 0,
+  "live_model_calls": 0,
+  "browser": {
+    "app": "Safari",
+    "desktop_visual_checked": true,
+    "mobile_browser_checked": false,
+    "observed": [
+      "fee preview before signing",
+      "controlled delivery outage after payment",
+      "recovery same transaction and fee",
+      "one bill after recovery",
+      "history search and clear",
+      "CSV visible in Downloads"
+    ],
+    "local_transaction_hash": "0x0a7a591ed59e68bb26dc97e98fe01be4dd3721fe70d3cf85a0a98aec2033d225",
+    "local_actual_fee_wei": "102475000000000"
+  },
+  "source_sha256": {
+    "README.md": "e07335a8f8ede75220656a0bb0d661a2730cb227588a3e5727746c5da8cd8825",
+    "docs/GAS_FEES.md": "31f584bd33d552d1f54cea245c831b32dc7d22a6d354292d32c29fc1674d4a70",
+    "docs/AGENT_CENTER.md": "31e67604b2922549302fb54b50d617ea5bc1177062e011d626c311ca9a0ff4f0",
+    "agentpay/chain_client.py": "7879bb036bcc80a20846b085d75d0a81c7184bb656e146063f419e1f7b7911f8",
+    "agentpay/fee_preview.py": "4f8925f7b931cbd07c2375d66e9826add1a1a0139bf9e78265c98c8289058188",
+    "agentpay/agent_center.py": "0f67bf5978100d741ade71fa9d9fafdfe971ec8cfa6038eb2bcf13dc9a0cf311",
+    "agentpay/billing.py": "0802e1909218de4c802dd700fbeb755111fdbc1cab1dc5e5ef2ca2a72fc298d3",
+    "agentpay/center_demo.py": "db8829d72ec5bb037fbddead4c990f2fa17e86f68ffdb550c766f5c562d7b544",
+    "agentpay/static/agent_center.html": "b3eb7c347246a1e805fa06ed806d6082c48b3535cc725f6f356dbfc3264ac815",
+    "agentpay/static/agent_center.css": "e3d9fa25d5a33a67ab200f6aabf3f8b696379bb62d61f03b83a2513d80698707",
+    "agentpay/static/agent_center.js": "15aef711a4f85a72d54743e023446ea9fb8f157356668c735946cbc814f3d705",
+    "run_agent_center.py": "cbae85de4202c9e3157ee02a40508ce439f96a6d5f3feb542b1ba9a4bd759832",
+    "scripts/verify_agent_center.py": "f0bceac4c8cbef68846fbc17bb8443ac2eee0dbe9fd2b28815e9503e44ad9eca",
+    "tests/test_fee_preview.py": "c593aab5163ee26eb03a4bbf63ad639bb1300c97432f9a2abec221496a13078f",
+    "tests/test_billing.py": "938017baba2dc1feb72be3c64c21856d03316162cba7a9c0640631f1026fa0a8",
+    "tests/test_agent_center.py": "eb992dee0f617e0cfc1e09ef50473dc74161923ac0afc10d39fc61bcd380a00d"
+  },
+  "limitations": [
+    "Client estimates are not on-chain final fee hard caps.",
+    "Recovery may rebroadcast only original signed bytes and does not rewrite their fees.",
+    "Local demo starts a new chain each process; strict-mode journals persist on their original machine.",
+    "Billing covers this Agent journal, excluding Principal setup/revocation/refund transactions.",
+    "Base oracle compatibility only was verified; no new public purchase performed."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "author": "MU JIAN",
+  "last_modified_by": "MU JIAN",
+  "date_hong_kong": "2026-12-08",
+  "stable_branch": "submission/stable-20261208",
+  "stable_commit": "9d436028513ef3c679647c4690abad06566c815f",
+  "feature_branch": "feat/prepaid-call-packs-20261208",
+  "merged_into_stable": false,
+  "mode": "local-evm",
+  "features": [
+    "fixed ten-call pack with existing bounded spend contract",
+    "domain-bound terms and authenticated atomic off-chain usage",
+    "durable idempotent purchase and usage recovery",
+    "separate purchase bill, usage records and exact amortization"
+  ],
+  "regression": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "400",
+    "time": "45.493",
+    "timestamp": "2026-12-08T02:02:31.107139+08:00"
+  },
+  "stable_tests": 349,
+  "new_tests": 51,
+  "http_checks_passed": 21,
+  "single_vs_pack_transactions": [
+    10,
+    1
+  ],
+  "local_purchase_gas_savings_percent": "88.23",
+  "public_transactions_sent": 0,
+  "live_model_calls": 0,
+  "browser": {
+    "app": "Safari",
+    "desktop_checked": true,
+    "mobile_checked": false,
+    "observed": [
+      "fee preview",
+      "purchase delivery outage and original transaction recovery",
+      "usage response loss and same request recovery",
+      "two calls used and eight remain",
+      "one purchase bill",
+      "CSV download",
+      "correct actual-use amortization after reload"
+    ],
+    "local_transaction_hash": "0x9b3f9afd43a3e26ca5f4c39b2c4c17607c24e51d9deb5449f8212c532b62efda",
+    "actual_fee_wei": "102463000000000",
+    "used_count": 2,
+    "amortized_gas_per_used_call_wei": "51231500000000"
+  },
+  "source_sha256": {
+    "README.md": "a8bf0b43d1a8f987c602d157d5648b2b48914e9912027fb0cb8d638adcb3e5ae",
+    "docs/PREPAID_CALL_PACKS.md": "53ff65b8d8c9811371be0a357ca320ecc0bfb8c27810e2296641037d64f69910",
+    "agentpay/prepaid_api.py": "94c6e73783ed91856b32ffabfc63c76204b62042ea548920fbcf3bebae3c7e40",
+    "agentpay/prepaid_client.py": "f09b18f3030f58207329464f2c88acf8f52828eaa05b2bfa7df3deafd9b41b8a",
+    "agentpay/prepaid_center.py": "c31e5e8d10c4fa135ff166c5c10312c3dd9fb89a468844084afb2ad6e4f1b3c2",
+    "agentpay/prepaid_demo.py": "f319edc655fb57357515043a839d12ad826639eb0f89bf977090a3413e28f544",
+    "agentpay/static/prepaid_center.html": "883e3bb88c98d79c7f18be5db2ba35e1b8a59f1b14f00c8a70d14dc04602ccdf",
+    "agentpay/static/prepaid_center.js": "fdf39af9c241313148ebc26686dc9e65264d3a90c3c70c1c0ef5ddbaf2704ec8",
+    "agentpay/static/prepaid_center.css": "53b9112404572051bd15218cb5a392cb7a52bfe52259a1d0c40ac7a86c200afd",
+    "run_prepaid_center.py": "ce7f0a322bce51e5e9c93e75ba8b946a50546cd20b65f90fc0326297c3fc8f3b",
+    "scripts/verify_prepaid_packs.py": "cd55435d562ea0bb852d3e1635e1fe8a6ddd73e7206796828b4220cc81a1ab49",
+    "tests/test_prepaid_api.py": "0192cefa448fe1f57c37fb58c8dbdb2ec7346751cfe27a6a0ff100ee21e45263",
+    "tests/test_prepaid_client.py": "6d3ded4bd0f2139124c9bc70226d1b248cee6adf5f44ed430bcb82b6e73ee6b0",
+    "tests/test_prepaid_center.py": "6d018636fdeb0ce6b8e3e7612022fdd67d54503ce443ff9a9cbf6c255dfe186b"
+  },
+  "limits": [
+    "Local Py-EVM synthetic gas and API prices; not a mainnet savings forecast.",
+    "Comparison includes purchase execution fees, excludes shared Principal setup and revoke/refund costs.",
+    "Unused package rights are prepaid merchant obligations; no merchant refund mechanism.",
+    "Merchant controls off-chain metering and delivery; signed requests and idempotency do not remove that trust.",
+    "Revocation blocks new payments; existing paid rights remain usable.",
+    "Experimental local runner; not a new public-testnet deployment.",
+    "Original stable entry points and contract source/artifacts are unchanged."
+  ]
+}

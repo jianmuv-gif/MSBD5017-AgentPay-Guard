@@ -1,0 +1,245 @@
+{
+  "author": "MU JIAN",
+  "last_modified_by": "MU JIAN",
+  "executed_at_utc": "2026-12-07T17:24:36.866109+00:00",
+  "mode": "local-evm",
+  "transport": "real loopback HTTP",
+  "public_transactions_sent": 0,
+  "live_model_calls": 0,
+  "passed": true,
+  "checks": [
+    {
+      "name": "preview_does_not_consume_nonce_or_balance",
+      "passed": true
+    },
+    {
+      "name": "lost_delivery_and_duplicate_confirmation_pay_once",
+      "passed": true
+    },
+    {
+      "name": "unfinished_purchase_blocks_new_preview",
+      "passed": true
+    },
+    {
+      "name": "status_history_and_export_are_read_only",
+      "passed": true
+    },
+    {
+      "name": "recovery_reuses_same_hash_without_new_nonce",
+      "passed": true
+    },
+    {
+      "name": "recovery_retains_original_fee_and_result",
+      "passed": true
+    },
+    {
+      "name": "subsequent_explicit_purchase_delivered",
+      "passed": true
+    },
+    {
+      "name": "subsequent_explicit_purchase_delivered",
+      "passed": true
+    },
+    {
+      "name": "exhausted_budget_rejected_without_new_payment",
+      "passed": true
+    },
+    {
+      "name": "filtered_csv_matches_one_original_purchase",
+      "passed": true
+    },
+    {
+      "name": "purchase_and_gas_totals_match_actual_balance_changes",
+      "passed": true
+    }
+  ],
+  "first_preview": {
+    "fee": {
+      "estimated_at_utc": "2026-12-07T17:24:36.412619+00:00",
+      "block_number": 2,
+      "chain_id": 131277322940537,
+      "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+      "gas_limit": 124750,
+      "gas_price_wei": "1000000000",
+      "execution_fee_wei": "124750000000000",
+      "l1_data_fee_wei": "0",
+      "operator_fee_wei": "0",
+      "total_fee_wei": "124750000000000",
+      "total_fee_eth": "0.000124750000000000",
+      "complete": true,
+      "missing_components": [],
+      "wallet_balance_wei": "1000000000000000000000000",
+      "warnings": [
+        "Estimate only; actual receipt fees may differ. Client guards do not constrain a compromised signing key."
+      ],
+      "fee_sources": {
+        "execution_fee_wei": "transaction.gas*transaction.gasPrice",
+        "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+        "operator_fee_wei": "local_evm_has_no_rollup_fees"
+      },
+      "currency": "test ETH",
+      "network": "local-evm"
+    },
+    "payment_amount_wei": "1000000000000000",
+    "policy_remaining_wei": "3000000000000000",
+    "allowed": true
+  },
+  "first_transaction_hash": "0xfc02f926cf3cd5f00835c2e99c1b7b9e5b3c78aa44782c772c573e9431d0f9c5",
+  "agent_nonce_delta": 3,
+  "agent_gas_balance_delta_wei": "273225000000000",
+  "merchant_payment_delta_wei": "3000000000000000",
+  "history": {
+    "rows": [
+      {
+        "purchase_id": "0xfc02f926cf3cd5f00835c2e99c1b7b9e5b3c78aa44782c772c573e9431d0f9c5",
+        "policy_id": "0xe01df424d32a94e8494d872b4f3ea9707661f317b3afb2f85f1b88f344ad1ece",
+        "transaction_hash": "0xfc02f926cf3cd5f00835c2e99c1b7b9e5b3c78aa44782c772c573e9431d0f9c5",
+        "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+        "payment_amount_wei": "1000000000000000",
+        "payment_amount_eth": "0.001000000000000000",
+        "amount_source": "transaction.input",
+        "state": "delivered",
+        "chain_status": "confirmed",
+        "created_at": "2026-12-07T17:24:36+00:00",
+        "block_number": 3,
+        "receipt_status": 1,
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 102475,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "102475000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "102475000000000",
+          "total_fee_eth": "0.000102475000000000",
+          "known_fee_wei": "102475000000000",
+          "known_fee_eth": "0.000102475000000000",
+          "complete": true,
+          "missing_components": [],
+          "network": "local-evm",
+          "currency": "test ETH",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      },
+      {
+        "purchase_id": "0x8a635d8b5e63b5ff5f1fda1226f75a44d733ea78dd731616ed3b45baf78ac64b",
+        "policy_id": "0xe01df424d32a94e8494d872b4f3ea9707661f317b3afb2f85f1b88f344ad1ece",
+        "transaction_hash": "0x8a635d8b5e63b5ff5f1fda1226f75a44d733ea78dd731616ed3b45baf78ac64b",
+        "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+        "payment_amount_wei": "1000000000000000",
+        "payment_amount_eth": "0.001000000000000000",
+        "amount_source": "transaction.input",
+        "state": "delivered",
+        "chain_status": "confirmed",
+        "created_at": "2026-12-07T17:24:36+00:00",
+        "block_number": 5,
+        "receipt_status": 1,
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 85375,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "85375000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "85375000000000",
+          "total_fee_eth": "0.000085375000000000",
+          "known_fee_wei": "85375000000000",
+          "known_fee_eth": "0.000085375000000000",
+          "complete": true,
+          "missing_components": [],
+          "network": "local-evm",
+          "currency": "test ETH",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      },
+      {
+        "purchase_id": "0x65071783baf6bd284600714c69b4e99f6a01f2d500380340ed3f4b4b99a5bb61",
+        "policy_id": "0xe01df424d32a94e8494d872b4f3ea9707661f317b3afb2f85f1b88f344ad1ece",
+        "transaction_hash": "0x65071783baf6bd284600714c69b4e99f6a01f2d500380340ed3f4b4b99a5bb61",
+        "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+        "payment_amount_wei": "1000000000000000",
+        "payment_amount_eth": "0.001000000000000000",
+        "amount_source": "transaction.input",
+        "state": "delivered",
+        "chain_status": "confirmed",
+        "created_at": "2026-12-07T17:24:36+00:00",
+        "block_number": 4,
+        "receipt_status": 1,
+        "gas_fee": {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "gas_used": 85375,
+          "effective_gas_price_wei": "1000000000",
+          "execution_fee_wei": "85375000000000",
+          "l1_data_fee_wei": "0",
+          "operator_fee_wei": "0",
+          "total_fee_wei": "85375000000000",
+          "total_fee_eth": "0.000085375000000000",
+          "known_fee_wei": "85375000000000",
+          "known_fee_eth": "0.000085375000000000",
+          "complete": true,
+          "missing_components": [],
+          "network": "local-evm",
+          "currency": "test ETH",
+          "fee_sources": {
+            "payer_address": "receipt.from",
+            "effective_gas_price_wei": "receipt.effectiveGasPrice",
+            "execution_fee_wei": "receipt.gasUsed*effective_gas_price_wei",
+            "l1_data_fee_wei": "local_evm_has_no_rollup_fees",
+            "operator_fee_wei": "local_evm_has_no_rollup_fees"
+          }
+        }
+      }
+    ],
+    "gas_fees": {
+      "total_fee_wei": "273225000000000",
+      "total_fee_eth": "0.000273225000000000",
+      "known_fee_wei": "273225000000000",
+      "known_fee_eth": "0.000273225000000000",
+      "complete": true,
+      "transaction_count": 3,
+      "reverted_transaction_count": 0,
+      "by_payer": [
+        {
+          "payer_address": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF",
+          "total_fee_wei": "273225000000000",
+          "total_fee_eth": "0.000273225000000000",
+          "known_fee_wei": "273225000000000",
+          "known_fee_eth": "0.000273225000000000",
+          "complete": true,
+          "transaction_count": 3,
+          "reverted_transaction_count": 0
+        }
+      ],
+      "currency": "test ETH"
+    },
+    "purchase_total_wei": "3000000000000000",
+    "purchase_total_eth": "0.003000000000000000",
+    "known_purchase_total_wei": "3000000000000000",
+    "known_purchase_total_eth": "0.003000000000000000",
+    "purchase_total_complete": true,
+    "confirmed_purchase_count": 3,
+    "unverified_transaction_count": 0,
+    "transaction_count": 3,
+    "currency": "test ETH",
+    "timezone": "UTC",
+    "scope": "This Agent journal only; confirmed API purchase amounts and transaction gas; excludes Principal deployment, grant, revoke and refund fees."
+  },
+  "filtered_csv": "﻿created_at_utc,policy_id,transaction_hash,payer_address,state,chain_status,receipt_status,block_number,payment_amount_eth,payment_amount_wei,gas_fee_eth,gas_fee_wei,gas_fee_complete,execution_fee_wei,l1_data_fee_wei,operator_fee_wei\r\n2026-12-07T17:24:36+00:00,0xe01df424d32a94e8494d872b4f3ea9707661f317b3afb2f85f1b88f344ad1ece,0xfc02f926cf3cd5f00835c2e99c1b7b9e5b3c78aa44782c772c573e9431d0f9c5,0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF,delivered,confirmed,1,3,0.001000000000000000,1000000000000000,0.000102475000000000,102475000000000,True,102475000000000,0,0\r\n",
+  "limits": [
+    "Disposable local chain and synthetic gas prices, not Base fee measurements.",
+    "Recovery may resend only the same signed transaction; it never creates replacement spend.",
+    "The public report excludes raw transactions, signatures, private keys and UI tokens."
+  ]
+}

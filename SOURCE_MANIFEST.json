@@ -1,0 +1,637 @@
+{
+  "author": "MU JIAN",
+  "last_modified_by": "MU JIAN",
+  "snapshot_date": "2026-12-08",
+  "origin_commit": "e1e0c3b25fe5f533695b3d15438eeaf513ae1871",
+  "publication_status_at_packaging": "public repository created; source commit verified separately",
+  "file_count_excluding_manifest": 125,
+  "manifest_scope": "Every packaged file except this manifest itself; no Git history or private runtime files.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 299,
+      "sha256": "d22eae055785de5ae23cec083f536bea22a3ee57f8b04296d4003353ffebae9e"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 1012,
+      "sha256": "b6b6b1a4571672c070a94c58adbc185f70ec367b9e7cfae1d9fd44c2f5bef0da"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 866,
+      "sha256": "9371729b6dabd1b03e16b06b7b505c50361caea5e6cef8a4138adeb546a93a37"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9760,
+      "sha256": "361ca7c9cf6f955518ac7af4fc430d2784ae865b625c896aa9d7bbf570533fa8"
+    },
+    {
+      "path": "agent.py",
+      "bytes": 2337,
+      "sha256": "d003b3f42432a61443cdcc56e316688718e3855173278c5404301865fa887d3e"
+    },
+    {
+      "path": "agentpay/__init__.py",
+      "bytes": 96,
+      "sha256": "52f95c65a7efeee57eccfe1d6d801373c7266a43c306e03ce2a9012a8f5074a3"
+    },
+    {
+      "path": "agentpay/agent_center.py",
+      "bytes": 12128,
+      "sha256": "0f67bf5978100d741ade71fa9d9fafdfe971ec8cfa6038eb2bcf13dc9a0cf311"
+    },
+    {
+      "path": "agentpay/api.py",
+      "bytes": 7195,
+      "sha256": "1aaeb887fc9ceafe2231be42cab2372f2f41865125adc4a3d0dfa6043a1a0faa"
+    },
+    {
+      "path": "agentpay/billing.py",
+      "bytes": 13618,
+      "sha256": "0802e1909218de4c802dd700fbeb755111fdbc1cab1dc5e5ef2ca2a72fc298d3"
+    },
+    {
+      "path": "agentpay/center_demo.py",
+      "bytes": 2612,
+      "sha256": "db8829d72ec5bb037fbddead4c990f2fa17e86f68ffdb550c766f5c562d7b544"
+    },
+    {
+      "path": "agentpay/chain_api.py",
+      "bytes": 14640,
+      "sha256": "c619c249a041c66e3ff253290bf0e660b9e1d744398b415ac34e105ff3ef9235"
+    },
+    {
+      "path": "agentpay/chain_client.py",
+      "bytes": 20017,
+      "sha256": "7879bb036bcc80a20846b085d75d0a81c7184bb656e146063f419e1f7b7911f8"
+    },
+    {
+      "path": "agentpay/client.py",
+      "bytes": 4904,
+      "sha256": "e31693e1a6db9e546e69334d6cb11fbb35eec7ecf5a1db7afa6fb607e0c810f2"
+    },
+    {
+      "path": "agentpay/crypto.py",
+      "bytes": 2927,
+      "sha256": "df81642b540dce9796aaad035f644d4b65e19211271dfcd221f121ae7d39fb8d"
+    },
+    {
+      "path": "agentpay/engine.py",
+      "bytes": 23705,
+      "sha256": "24f248c06cb3aa1838303bd5f4db3d9bfc2c8cb68f13599b8fcfc4bcbae3706c"
+    },
+    {
+      "path": "agentpay/evm.py",
+      "bytes": 11341,
+      "sha256": "8aa30164e64e5bfcf277b18f941f18f916ee5cfadd019da1f305aad4459432a0"
+    },
+    {
+      "path": "agentpay/fee_preview.py",
+      "bytes": 9919,
+      "sha256": "4f8925f7b931cbd07c2375d66e9826add1a1a0139bf9e78265c98c8289058188"
+    },
+    {
+      "path": "agentpay/fee_report.py",
+      "bytes": 6284,
+      "sha256": "352bb5859b8f3c888f60f309356285bf2a33f725dce65ad94f9cdd220bbe2174"
+    },
+    {
+      "path": "agentpay/feedback_lab.py",
+      "bytes": 21661,
+      "sha256": "65fb742c8f091d9fc2d7d417c7b49e583ab3a24755885741e091d9a400116942"
+    },
+    {
+      "path": "agentpay/flow_journal.py",
+      "bytes": 12734,
+      "sha256": "a75ae8e76520d184f5dc2dee9d98bab2571124fc56460dc843c530c853417210"
+    },
+    {
+      "path": "agentpay/gas_fees.py",
+      "bytes": 12219,
+      "sha256": "cd80460212c4462677929be69d981c5614deb5b0bb96c3346e5401ea2a1f7b86"
+    },
+    {
+      "path": "agentpay/model_agent.py",
+      "bytes": 6253,
+      "sha256": "be2b7b85932ccae874dd482bb29d346987f4822958800daa7da825d05aa9c2d3"
+    },
+    {
+      "path": "agentpay/models.py",
+      "bytes": 2326,
+      "sha256": "85f208ab1fffc996af040985f2665d793708581b7b9d8ee27d4b8c36357fa21a"
+    },
+    {
+      "path": "agentpay/policy_lab.py",
+      "bytes": 14482,
+      "sha256": "c50ccd375f77a6f041548f63faf52ee9ae5b10e118ad8d0f8d214c5b9ece3770"
+    },
+    {
+      "path": "agentpay/prepaid_api.py",
+      "bytes": 16373,
+      "sha256": "94c6e73783ed91856b32ffabfc63c76204b62042ea548920fbcf3bebae3c7e40"
+    },
+    {
+      "path": "agentpay/prepaid_center.py",
+      "bytes": 6135,
+      "sha256": "c31e5e8d10c4fa135ff166c5c10312c3dd9fb89a468844084afb2ad6e4f1b3c2"
+    },
+    {
+      "path": "agentpay/prepaid_client.py",
+      "bytes": 15634,
+      "sha256": "f09b18f3030f58207329464f2c88acf8f52828eaa05b2bfa7df3deafd9b41b8a"
+    },
+    {
+      "path": "agentpay/prepaid_demo.py",
+      "bytes": 3224,
+      "sha256": "f319edc655fb57357515043a839d12ad826639eb0f89bf977090a3413e28f544"
+    },
+    {
+      "path": "agentpay/static/agent_center.css",
+      "bytes": 12255,
+      "sha256": "e3d9fa25d5a33a67ab200f6aabf3f8b696379bb62d61f03b83a2513d80698707"
+    },
+    {
+      "path": "agentpay/static/agent_center.html",
+      "bytes": 9438,
+      "sha256": "b3eb7c347246a1e805fa06ed806d6082c48b3535cc725f6f356dbfc3264ac815"
+    },
+    {
+      "path": "agentpay/static/agent_center.js",
+      "bytes": 18855,
+      "sha256": "15aef711a4f85a72d54743e023446ea9fb8f157356668c735946cbc814f3d705"
+    },
+    {
+      "path": "agentpay/static/app.js",
+      "bytes": 16090,
+      "sha256": "6d1d3e3e262234999d4e3ff6e174f4db670376a8fbd936cc2e32d1ab32277e85"
+    },
+    {
+      "path": "agentpay/static/feedback_lab.css",
+      "bytes": 19930,
+      "sha256": "e36285cf9f4d82f47569e5c5974dce42449925f00047d7d3fe6e4e5781457261"
+    },
+    {
+      "path": "agentpay/static/feedback_lab.html",
+      "bytes": 10435,
+      "sha256": "a3357aa446c0ec755340716dd0143e9dce30fb0a921bfacba717d1cda5ba5bbc"
+    },
+    {
+      "path": "agentpay/static/feedback_lab.js",
+      "bytes": 18019,
+      "sha256": "8510b93d9db9de9b437e69521f9183f31f48d1c06b1d21f226cba1bff887f4e5"
+    },
+    {
+      "path": "agentpay/static/index.html",
+      "bytes": 10837,
+      "sha256": "42e72538961530be10ee331c300e4f456b087ff7749e559e5bda4e2881048e97"
+    },
+    {
+      "path": "agentpay/static/prepaid_center.css",
+      "bytes": 2215,
+      "sha256": "53b9112404572051bd15218cb5a392cb7a52bfe52259a1d0c40ac7a86c200afd"
+    },
+    {
+      "path": "agentpay/static/prepaid_center.html",
+      "bytes": 8747,
+      "sha256": "883e3bb88c98d79c7f18be5db2ba35e1b8a59f1b14f00c8a70d14dc04602ccdf"
+    },
+    {
+      "path": "agentpay/static/prepaid_center.js",
+      "bytes": 18139,
+      "sha256": "fdf39af9c241313148ebc26686dc9e65264d3a90c3c70c1c0ef5ddbaf2704ec8"
+    },
+    {
+      "path": "agentpay/static/style.css",
+      "bytes": 15541,
+      "sha256": "5e33c449f8cf8c2e91d73191a020f79e9f3ef4cf9d40bc2312ac5e45ea5866aa"
+    },
+    {
+      "path": "chain_agent.py",
+      "bytes": 2417,
+      "sha256": "645819b4dcf70030ad025552fb9d7b43fd9949cfb0dd96b943b919260b32f660"
+    },
+    {
+      "path": "continue-project.ps1",
+      "bytes": 3776,
+      "sha256": "0133deb2cc743c2f3ff1a4118c080291562d7167279ec6d75da40edf1c879917"
+    },
+    {
+      "path": "contracts/DelegatedPayments.sol",
+      "bytes": 4497,
+      "sha256": "645b28ea6f9e55703b373a7277eec335b42a6ec8473507021e9b727e35a53e24"
+    },
+    {
+      "path": "contracts/README.md",
+      "bytes": 2913,
+      "sha256": "3ed5fa0df061875aeaaa55f346f6048f540a2ce6aa15e1c0395e78cd8280f6d9"
+    },
+    {
+      "path": "contracts/TestRecipients.sol",
+      "bytes": 937,
+      "sha256": "ec8805ccd242f630d1ef3402cc4e104272670dc43c37cbc301db740d23ada238"
+    },
+    {
+      "path": "contracts/artifacts/DelegatedPayments.json",
+      "bytes": 24106,
+      "sha256": "5657324b402f5f1228e4db3286daaeb1663de478c50f15d9a5fd7ac4f3d63166"
+    },
+    {
+      "path": "contracts/artifacts/ReentrantRecipient.json",
+      "bytes": 3601,
+      "sha256": "2fbb54ef57c458a9b254ce6fb88372b19191e8bdd207226736f5dfc4308a599f"
+    },
+    {
+      "path": "contracts/artifacts/RejectingRecipient.json",
+      "bytes": 994,
+      "sha256": "60ff78d535e636c8f570f45d8b3010255ead3959fdf6a7c3e98f25b52fc4e6ab"
+    },
+    {
+      "path": "contracts/compile.cjs",
+      "bytes": 1732,
+      "sha256": "51ce8c5e7e784916747371585a729658e95e98e43bccc88ad90d8dac26024e98"
+    },
+    {
+      "path": "demo.py",
+      "bytes": 7513,
+      "sha256": "181d2781cdf06d4308e677e0b9b389530a05716c7d8ba05dd4b76901517be634"
+    },
+    {
+      "path": "docs/AGENT_CENTER.md",
+      "bytes": 8004,
+      "sha256": "31e67604b2922549302fb54b50d617ea5bc1177062e011d626c311ca9a0ff4f0"
+    },
+    {
+      "path": "docs/GAS_FEES.md",
+      "bytes": 4647,
+      "sha256": "31f584bd33d552d1f54cea245c831b32dc7d22a6d354292d32c29fc1674d4a70"
+    },
+    {
+      "path": "docs/PREPAID_CALL_PACKS.md",
+      "bytes": 6968,
+      "sha256": "4ae944e9baba1df8659c6738f0ee4bbf69385666fef65b40e663b3f0e0e281f1"
+    },
+    {
+      "path": "final-demo.ps1",
+      "bytes": 739,
+      "sha256": "70ddb210c8fb6f6d9336d76e3a83f4649ecd49a49f891b73276f051dbc6136b7"
+    },
+    {
+      "path": "local-agent-demo.ps1",
+      "bytes": 857,
+      "sha256": "129826af0bab85f79e157b65d8f02ef4eb10169dbee6d7174c2e4cdd14289a44"
+    },
+    {
+      "path": "model_agent.py",
+      "bytes": 1308,
+      "sha256": "2dc104e825bb5c2a7eec716c34e9bb34f3501a131c6323bf9d6572ef4d2c6e0d"
+    },
+    {
+      "path": "output/agent_center_20261208/VALIDATION.json",
+      "bytes": 3331,
+      "sha256": "2203ecb839d72f967f792c817e2e4671c6791a19efcae2c3ee0b65169da44ccc"
+    },
+    {
+      "path": "output/agent_center_20261208/base-preview-readonly.json",
+      "bytes": 2433,
+      "sha256": "ddaba62924184941a4bc1ec64a2a85186ebe8a00f9f5714dc64354567ca7918c"
+    },
+    {
+      "path": "output/agent_center_20261208/http-validation.json",
+      "bytes": 9921,
+      "sha256": "00b04f120af29d8fb78012c697dc96362cd068686883630af757c9e625b2a60e"
+    },
+    {
+      "path": "output/agent_center_20261208/tests.xml",
+      "bytes": 46965,
+      "sha256": "9011effe382518014e61e2adaf95358e0fb75b9fdf32154b212d06e3710a3dac"
+    },
+    {
+      "path": "output/base_sepolia_demo.json",
+      "bytes": 5105,
+      "sha256": "b9835a63eb8507dbeb336d23261c4f37ffd0b71890afc0e8a2b0cc8a15f558cc"
+    },
+    {
+      "path": "output/base_sepolia_deployment.json",
+      "bytes": 1272,
+      "sha256": "5b9e6aaf6ec019b6b07754af032ac92c64617874e5acc82c3d2095c08db07c18"
+    },
+    {
+      "path": "output/base_sepolia_recovery_validation.json",
+      "bytes": 797,
+      "sha256": "0a122b0f004968aa0de6d34ec4b9ae055b4e23d17d2d66a353d04f13bf5ea1aa"
+    },
+    {
+      "path": "output/base_sepolia_revocation_benchmark.json",
+      "bytes": 8276,
+      "sha256": "e5ccc24b36261fd936ea452bd7e4d5f327fc0b43670ab668e0c11f8ecbfe4590"
+    },
+    {
+      "path": "output/gas_fees_20261207/http-validation.json",
+      "bytes": 1250,
+      "sha256": "b2e9b87c7297c1f9bdac21130bee9dcc0ac242f18582aace315de6dc1ded3f48"
+    },
+    {
+      "path": "output/gas_fees_20261207/public-gas-fees.json",
+      "bytes": 34169,
+      "sha256": "01dee29f44a5b322ba8544b812ab91872a2eb9680d17caac986e80647104cb19"
+    },
+    {
+      "path": "output/gas_fees_20261207/tests.xml",
+      "bytes": 37859,
+      "sha256": "d0ecb4703f7c040402dfd409a85680b2ad79d1f8ad2a5d302e8c82f965d9aa11"
+    },
+    {
+      "path": "output/prepaid_packs_20261208/VALIDATION.json",
+      "bytes": 3750,
+      "sha256": "7f7f7d432ca80d309d31b82552307af1b5d33064ee28b8bd359b6651c6b8c5ad"
+    },
+    {
+      "path": "output/prepaid_packs_20261208/http-comparison.json",
+      "bytes": 32388,
+      "sha256": "7b70267c457c08cc7bdc3b1b6d67a8910d7e307143883093979a8f75e0aeaa77"
+    },
+    {
+      "path": "output/prepaid_packs_20261208/tests.xml",
+      "bytes": 53387,
+      "sha256": "d9c0a7027402852a1c728fe84aeecadf327bb2a289ff9098b420357dcbdfeeb2"
+    },
+    {
+      "path": "principal.py",
+      "bytes": 3256,
+      "sha256": "e9113daab8bcee924395914d4ba59bcf660b36a3ba31be79b229f628b7dabeec"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 83,
+      "sha256": "2507b90dcebe6681681b360c2c158ad9670199060364b4c50267e48d26c3fbd5"
+    },
+    {
+      "path": "requirements-browser.txt",
+      "bytes": 39,
+      "sha256": "4cdb619ad56356e7782421de754c6582ba821cb8c5da63039b4e41d0762ece48"
+    },
+    {
+      "path": "requirements-chain.txt",
+      "bytes": 131,
+      "sha256": "552c7b2c55564f0999155e9e419167818206ed06303a17f222b77e67ff6828a3"
+    },
+    {
+      "path": "requirements.lock.txt",
+      "bytes": 1211,
+      "sha256": "7414afbc26da2b9b9c18c3d59a8493709d32021ceadb40c1258d29432fe0cbaf"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 109,
+      "sha256": "0a25a661ed7845e00e3de4f9e40f3178398c67b659c683157b99ed4143af965d"
+    },
+    {
+      "path": "run.ps1",
+      "bytes": 875,
+      "sha256": "ef9d264cbfe8abc9135b0ed16c7240e3fea82ceac12c13b9ad110ed0410875f2"
+    },
+    {
+      "path": "run.py",
+      "bytes": 2965,
+      "sha256": "5189d81505187eeccd4549bb0885e3e6c5d8237143f01d9493bcece47fd5ef5d"
+    },
+    {
+      "path": "run_agent_center.py",
+      "bytes": 4771,
+      "sha256": "cbae85de4202c9e3157ee02a40508ce439f96a6d5f3feb542b1ba9a4bd759832"
+    },
+    {
+      "path": "run_chain.py",
+      "bytes": 1275,
+      "sha256": "aa8dbfa6586b6b28c1d9811fe258b405d631b2bf93495c3ca62837a545200ed7"
+    },
+    {
+      "path": "run_feedback_lab.py",
+      "bytes": 1788,
+      "sha256": "c757f7e727e54e52d80a7915f426ebbc6aa8a77de226c521ffa8635b706f09d3"
+    },
+    {
+      "path": "run_prepaid_center.py",
+      "bytes": 2172,
+      "sha256": "ce7f0a322bce51e5e9c93e75ba8b946a50546cd20b65f90fc0326297c3fc8f3b"
+    },
+    {
+      "path": "scripts/benchmark_chain_revocation.py",
+      "bytes": 17290,
+      "sha256": "6c21f225717f318e8dde3ee1302a93c359ec1356f9187051f66ba7ec3e4dfea9"
+    },
+    {
+      "path": "scripts/benchmark_revocation.py",
+      "bytes": 13615,
+      "sha256": "c407c09a488da25a457f3f147d7d371a869d654b8b8b46072c80622172ad70b9"
+    },
+    {
+      "path": "scripts/check_testnet_readiness.py",
+      "bytes": 11065,
+      "sha256": "e1b226ccce5bf006b5835d67a64e1c49ba417f72bc8175238dce4b3b6d2eb9f2"
+    },
+    {
+      "path": "scripts/classroom_demo.py",
+      "bytes": 8162,
+      "sha256": "c3a79f6953530c9497f245495e8da0c2967f223d8e90c97d1b80fdde2f22a191"
+    },
+    {
+      "path": "scripts/demo_chain.py",
+      "bytes": 17173,
+      "sha256": "d4196edb03af0d7be778ba29bd92da11f6c04bbc702002734a05b85168443b93"
+    },
+    {
+      "path": "scripts/demo_feedback_lab.py",
+      "bytes": 1631,
+      "sha256": "78814f996aa3077d2f09030db99851672b8ddad7d0cd049b864d6cedb9b3db22"
+    },
+    {
+      "path": "scripts/demo_model_agent.py",
+      "bytes": 9167,
+      "sha256": "49220672390669f1cb8a2e09a85efa3cb1f89dd9c8ed3dc99c28b0db0035e166"
+    },
+    {
+      "path": "scripts/demo_model_chain.py",
+      "bytes": 10008,
+      "sha256": "f4fbd247f9c6d4f6089fabb2b9b3a6f10c7ca8b571dbae36bf7cf377743f5df4"
+    },
+    {
+      "path": "scripts/deploy_testnet.py",
+      "bytes": 22318,
+      "sha256": "2e24bead7ad476fef7d6d58602cc9faf296b6ed3664d6fe33f56df12e039fbda"
+    },
+    {
+      "path": "scripts/init_chain_identities.py",
+      "bytes": 2267,
+      "sha256": "d951b838d50e58a9d4d4de05077d6d50f70596dc8327d94e3db42f4e0b9bacb6"
+    },
+    {
+      "path": "scripts/init_identities.py",
+      "bytes": 2900,
+      "sha256": "bd64c87c1d0b6785af9feb046613ce7440945bf29dfd52ae77bfca1d658a24a7"
+    },
+    {
+      "path": "scripts/verify_agent_center.py",
+      "bytes": 7197,
+      "sha256": "f0bceac4c8cbef68846fbc17bb8443ac2eee0dbe9fd2b28815e9503e44ad9eca"
+    },
+    {
+      "path": "scripts/verify_cli.py",
+      "bytes": 10678,
+      "sha256": "862342a64695d62af97e662b8bd175a9b1eaed2b84f9ae056d3d57a5f89efd46"
+    },
+    {
+      "path": "scripts/verify_dashboard.py",
+      "bytes": 10123,
+      "sha256": "7b83bf9fa4d6e5aade958b3dac346898e642901f86b877d3f49174123cb84bd5"
+    },
+    {
+      "path": "scripts/verify_prepaid_packs.py",
+      "bytes": 10067,
+      "sha256": "cd55435d562ea0bb852d3e1635e1fe8a6ddd73e7206796828b4220cc81a1ab49"
+    },
+    {
+      "path": "scripts/verify_public_evidence.py",
+      "bytes": 19415,
+      "sha256": "8969d1f6cc6f259f3b08f152ab4f629a0be17546c9f5da186d008dc2c88784ea"
+    },
+    {
+      "path": "tests/test_agent_center.py",
+      "bytes": 13215,
+      "sha256": "eb992dee0f617e0cfc1e09ef50473dc74161923ac0afc10d39fc61bcd380a00d"
+    },
+    {
+      "path": "tests/test_billing.py",
+      "bytes": 12249,
+      "sha256": "938017baba2dc1feb72be3c64c21856d03316162cba7a9c0640631f1026fa0a8"
+    },
+    {
+      "path": "tests/test_chain_benchmark.py",
+      "bytes": 4717,
+      "sha256": "d27460e3781b514661b87b86218ce2e7e6855fe9d57bf4284f26c8246ce71d39"
+    },
+    {
+      "path": "tests/test_chain_demo_recovery.py",
+      "bytes": 9940,
+      "sha256": "0d0488e0a807f614a781b82d40237d74f37fd9e5cfa8aed0936cfe312ac7e34c"
+    },
+    {
+      "path": "tests/test_chain_http.py",
+      "bytes": 8133,
+      "sha256": "b3159d2d51b92afd61b9c2561909312103702c854d498a8932cd3e2e9f03f2f9"
+    },
+    {
+      "path": "tests/test_chain_recovery.py",
+      "bytes": 6610,
+      "sha256": "0ec410c4c1ab2a233a89934475d9652b3fa762f18b516a8da824abb85925571b"
+    },
+    {
+      "path": "tests/test_deployment_recovery.py",
+      "bytes": 6083,
+      "sha256": "a9be6b8cb241a433b5d784a90ecf73520d8046daf17a392a1c214e00a342608d"
+    },
+    {
+      "path": "tests/test_evm_contract.py",
+      "bytes": 18330,
+      "sha256": "ee08c3f59e2d0ad267ba7344cad96944d5f998d255cc5c1ce935c4d612b1e217"
+    },
+    {
+      "path": "tests/test_fee_preview.py",
+      "bytes": 8195,
+      "sha256": "c593aab5163ee26eb03a4bbf63ad639bb1300c97432f9a2abec221496a13078f"
+    },
+    {
+      "path": "tests/test_fee_report.py",
+      "bytes": 1659,
+      "sha256": "5450d1085b06d001671227ddf4c9241803db04fad369394506d4544f0ce8f257"
+    },
+    {
+      "path": "tests/test_feedback_lab.py",
+      "bytes": 4269,
+      "sha256": "eae519b98c6b41df2948e71304e62a872ec0c13630f9f7494bbeffbb7a510a13"
+    },
+    {
+      "path": "tests/test_gas_fee_integration.py",
+      "bytes": 13007,
+      "sha256": "912644cc2e705aea6ec2840be9220abf407dedbc1a212d5e711ed26e36d4f781"
+    },
+    {
+      "path": "tests/test_gas_fees.py",
+      "bytes": 14541,
+      "sha256": "526cee38623a85c2a4d414c56199c834d9f050a7fc32bba9b2b765a040a14ff6"
+    },
+    {
+      "path": "tests/test_identity_and_recovery.py",
+      "bytes": 9422,
+      "sha256": "c62bc669e1e879ebd7925e799c4489ee71387dae3f5523487997eac0b03200b4"
+    },
+    {
+      "path": "tests/test_model_agent.py",
+      "bytes": 7969,
+      "sha256": "a6b87f7d061dc8596e31282de3af9002c3c5dbd2a2a4b725374b4b9b0c049922"
+    },
+    {
+      "path": "tests/test_model_chain_demo.py",
+      "bytes": 1764,
+      "sha256": "1d499b236622fbe81bc9a29ac4fb7d12b6fdbcdff5d326dd46e5b91d54a537fe"
+    },
+    {
+      "path": "tests/test_model_demo.py",
+      "bytes": 1843,
+      "sha256": "6dd84f13b1acfe2f169662d2e4c1cb272cbd0f0960916378624f08c6969419c1"
+    },
+    {
+      "path": "tests/test_payments.py",
+      "bytes": 17704,
+      "sha256": "32cc03f31980a01b8efaac492de3224338c23c94727badc94197c1736b4dcb01"
+    },
+    {
+      "path": "tests/test_policy_lab.py",
+      "bytes": 3810,
+      "sha256": "ba0a5cc93fe6e118214b21df7c105fdc8d8b263ce1e931da0ba25f00080c0aba"
+    },
+    {
+      "path": "tests/test_prepaid_api.py",
+      "bytes": 13741,
+      "sha256": "0192cefa448fe1f57c37fb58c8dbdb2ec7346751cfe27a6a0ff100ee21e45263"
+    },
+    {
+      "path": "tests/test_prepaid_center.py",
+      "bytes": 8571,
+      "sha256": "6d018636fdeb0ce6b8e3e7612022fdd67d54503ce443ff9a9cbf6c255dfe186b"
+    },
+    {
+      "path": "tests/test_prepaid_client.py",
+      "bytes": 10845,
+      "sha256": "6d3ded4bd0f2139124c9bc70226d1b248cee6adf5f44ed430bcb82b6e73ee6b0"
+    },
+    {
+      "path": "tests/test_public_evidence_audit.py",
+      "bytes": 1739,
+      "sha256": "d8193627b352bf411b35ce4750cd1352eaad1633c056fa8db79ad221f2d78450"
+    },
+    {
+      "path": "tests/test_quote_settlement.py",
+      "bytes": 8652,
+      "sha256": "657eec7d5bafdee799d29279af59d77ab724303f53dc7ac0c23db532cacbfbd3"
+    },
+    {
+      "path": "tests/test_revocation_race.py",
+      "bytes": 4967,
+      "sha256": "d19417ed323c90703a8bca989f38177e2b9cf489843f4101bf03d5bdf3672026"
+    },
+    {
+      "path": "tests/test_revocation_settlement_semantics.py",
+      "bytes": 9282,
+      "sha256": "7ba14763027aad3443ec7135a3de232fb3ef2fcbab7940c48528deef657ab26c"
+    },
+    {
+      "path": "tests/test_testnet_readiness.py",
+      "bytes": 8567,
+      "sha256": "e7a78c232c5087c81e2bd17e7e636365614ad4a87facdc4836a97178f086612b"
+    }
+  ],
+  "repository": "https://github.com/jianmuv-gif/MSBD5017-AgentPay-Guard"
+}

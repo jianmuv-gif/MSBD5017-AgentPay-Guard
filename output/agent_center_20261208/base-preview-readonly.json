@@ -1,0 +1,69 @@
+{
+  "author": "MU JIAN",
+  "last_modified_by": "MU JIAN",
+  "checked_at_utc": "2026-12-07T17:23:13.217549+00:00",
+  "validation": "Base Sepolia fee oracle read compatibility only",
+  "public_chain_transactions": [],
+  "signed_transactions": 0,
+  "private_keys_read": false,
+  "eth_estimateGas_called": false,
+  "scope": "Empty calldata and an arbitrary public from address validate oracle RPC compatibility only. This is not a valid delegated purchase or its fee estimate.",
+  "source_sha256": "4f8925f7b931cbd07c2375d66e9826add1a1a0139bf9e78265c98c8289058188",
+  "unsigned_transaction": {
+    "from": "0x000000000000000000000000000000000000dEaD",
+    "to": "0xE575F0c576a6c4644d4833471b5bC7bA4FcA6d61",
+    "gas": 200000,
+    "gasPrice": "6000000",
+    "value": "0",
+    "nonce": 0,
+    "chainId": 84532,
+    "data": "0x"
+  },
+  "nonce_before": 0,
+  "nonce_after": 0,
+  "nonce_unchanged": true,
+  "preview": {
+    "estimated_at_utc": "2026-12-07T17:23:16.978473+00:00",
+    "block_number": 68711630,
+    "chain_id": 84532,
+    "payer_address": "0x000000000000000000000000000000000000dEaD",
+    "gas_limit": 200000,
+    "gas_price_wei": "6000000",
+    "execution_fee_wei": "1200000000000",
+    "l1_data_fee_wei": "17659945",
+    "operator_fee_wei": "0",
+    "total_fee_wei": "1200017659945",
+    "total_fee_eth": "0.000001200017659945",
+    "complete": true,
+    "missing_components": [],
+    "wallet_balance_wei": "4395358487472500084432",
+    "warnings": [
+      "Estimate only; actual receipt fees may differ. Client guards do not constrain a compromised signing key.",
+      "Base L1 data and operator inputs may change before inclusion; this is not a maximum final fee."
+    ],
+    "fee_sources": {
+      "execution_fee_wei": "transaction.gas*transaction.gasPrice",
+      "l1_data_fee_wei": "GasPriceOracle.getL1FeeUpperBound@preview_block",
+      "operator_fee_wei": "GasPriceOracle.getOperatorFee(gas_limit)@preview_block"
+    },
+    "currency": "test ETH",
+    "network": "base-sepolia"
+  },
+  "passed": true,
+  "rpc_methods_observed": [
+    "eth_gasPrice",
+    "eth_getTransactionCount",
+    "eth_chainId",
+    "eth_getBlockByNumber",
+    "eth_getBalance",
+    "eth_chainId",
+    "eth_call",
+    "eth_chainId",
+    "eth_chainId",
+    "eth_call",
+    "eth_chainId",
+    "eth_getTransactionCount"
+  ],
+  "rpc_write_methods_observed": [],
+  "rpc_trace": "Web3Middleware request_processor with strict read-only RPC allowlist"
+}

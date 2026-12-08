@@ -1,0 +1,127 @@
+{
+  "author": "MU JIAN",
+  "last_modified_by": "MU JIAN",
+  "executed_at_utc": "2026-11-18T13:05:37.622920+00:00",
+  "mode": "base-sepolia",
+  "passed": true,
+  "status": "passed",
+  "chain_id": 84532,
+  "contract": "0xE575F0c576a6c4644d4833471b5bC7bA4FcA6d61",
+  "transactions": [
+    {
+      "name": "grant-budget-policy",
+      "transaction_hash": "0x326dcb8feafb157954140a6e351c3620d97228e85198cc275b34cc5e4a3e997e",
+      "block_number": 60426407,
+      "block_hash": "0x9719347f4903449b1cce097b0a148ca25f3ead8eec5992b19e7e9669d85e8412",
+      "status": 1,
+      "gas_used": 190946
+    },
+    {
+      "name": "first-paid-call",
+      "transaction_hash": "0x8bf1f4588d20f61127c18af24c387f1f7fadcfd118feda1b4327bed639b1047b",
+      "block_number": 60426469,
+      "block_hash": "0x70bb45b0721d85f4c159bd5308ae3cc15d1f7d8e384c37a404c297986d14b7cd",
+      "status": 1,
+      "gas_used": 127451
+    },
+    {
+      "name": "second-paid-call",
+      "transaction_hash": "0xfc995e7e2a73aedf75a6fa6c6feca23a26187a37e11d39815cb72493323f6a8c",
+      "block_number": 60426536,
+      "block_hash": "0x5c03e7cd886ed616c862cbef8ab02c53a5c73b52a07191d1bc0a1349bb853158",
+      "status": 1,
+      "gas_used": 85351
+    },
+    {
+      "name": "over-budget-payment-reverted",
+      "transaction_hash": "0xb1cec0ac1bfdb4c7f4fc9e9780ef16ee7f3351b4c46525f6f884e6dea4bc51cd",
+      "block_number": 60426604,
+      "block_hash": "0xfcb3a392d9fe06fed77342cc531c9a60c35b8622c26c4664438786cae0c57b47",
+      "status": 0,
+      "gas_used": 64737
+    },
+    {
+      "name": "grant-revocation-policy",
+      "transaction_hash": "0xe54cda9fc6d7270f4ab3aa3a469f9b07caf9b32a20d475a652b0037bd790a145",
+      "block_number": 60426653,
+      "block_hash": "0xf77f72c08f027250266e849c3432f5957be98678f2f8f2576241d63f496c0bfa",
+      "status": 1,
+      "gas_used": 190946
+    },
+    {
+      "name": "payment-before-revocation",
+      "transaction_hash": "0xec4eb5eac4e7d929f6383a5ce6e2d386c5bf54bf3699d25dda53d0c4f1bb0dda",
+      "block_number": 60426704,
+      "block_hash": "0x8a72f4f6f60988dbc5a7f8c73eb85054f5026582be664655d62fc16f04377c2f",
+      "status": 1,
+      "gas_used": 102451
+    },
+    {
+      "name": "principal-revocation",
+      "transaction_hash": "0x577461a71cb9b6afae230fab6b5e925ca05cd33ac600f9bb5eb38f301986f1ae",
+      "block_number": 60426767,
+      "block_hash": "0xb92d072446ea23acb0c36c714d9b726b2d6c6f0b931959725b65cd2f31ae120a",
+      "status": 1,
+      "gas_used": 47939
+    },
+    {
+      "name": "old-challenge-after-revocation-reverted",
+      "transaction_hash": "0x2af75104430862ec3f84bcba0a6a0ac6e925b4e7e345031b5b2eaf5854b34fdb",
+      "block_number": 60426794,
+      "block_hash": "0x630fae3b33bdc169ee969373b58f0f301041a6b9db133a6441405cf346f77baf",
+      "status": 0,
+      "gas_used": 51467
+    }
+  ],
+  "budget_policy_id": "0x894916c42a06cb68acd71d12d70416088ddf27118583f654d432575ced7f45a6",
+  "revocation_policy_id": "0x054cae7d6ef966cb600b08f18541219c47575f42d49aea39031e9a6056653db7",
+  "recovery_checkpoint": true,
+  "checks": [
+    {
+      "name": "402 to real on-chain payment to API delivery",
+      "passed": true
+    },
+    {
+      "name": "Same purchased result recovered without another spend",
+      "passed": true
+    },
+    {
+      "name": "On-chain over-budget transaction reverted without transferring funds",
+      "passed": true
+    },
+    {
+      "name": "Revocation blocks an old challenge despite sufficient remaining escrow",
+      "remaining_before_wei": "2000000000000",
+      "price_wei": "1000000000000",
+      "passed": true
+    },
+    {
+      "name": "Only the three accepted calls transferred merchant funds",
+      "merchant_delta_wei": "3000000000000",
+      "measurement_block_number": 60426794,
+      "measurement_block_hash": "0x630fae3b33bdc169ee969373b58f0f301041a6b9db133a6441405cf346f77baf",
+      "measurement_scope": "Historical balance at this run's final transaction block; not the current or latest balance",
+      "passed": true
+    }
+  ],
+  "merchant_balance_observation": {
+    "recipient": "0x10632Fc3286bFF60dB3b1Aacb8798362d0116fa2",
+    "block_number": 60426794,
+    "block_hash": "0x630fae3b33bdc169ee969373b58f0f301041a6b9db133a6441405cf346f77baf",
+    "balance_before_wei": "0",
+    "balance_at_block_wei": "3000000000000",
+    "delta_wei": "3000000000000",
+    "observed_at_utc": "2026-11-18T13:07:15.359974+00:00",
+    "baseline_source": "merchant_balance_before saved when this run's checkpoint was created",
+    "scope": "Historical balance at this run's final transaction block; not the current or latest balance",
+    "reused_saved_observation": false
+  },
+  "revocation_wait_for_inclusion_ms": 6189.173,
+  "fresh_revocation_measurement": true,
+  "timing_note": "Illustrative fresh step wait; a resumed transaction has null timing rather than a receipt-lookup measurement",
+  "transport": "real HTTP over IPv4 loopback",
+  "gateway_component_has_signing_key": false,
+  "demo_orchestrator_holds_role_keys": true,
+  "roles_share_process": true,
+  "gas_note": "Agent transaction gas is separate from the Principal's escrow payment cap"
+}

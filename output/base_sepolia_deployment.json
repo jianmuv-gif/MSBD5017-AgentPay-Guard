@@ -1,0 +1,33 @@
+{
+  "author": "MU JIAN",
+  "last_modified_by": "MU JIAN",
+  "network": "Base Sepolia",
+  "chain_id": 84532,
+  "executed_at_utc": "2026-11-18T13:03:52.143975+00:00",
+  "status": "deployed",
+  "broadcast": true,
+  "broadcast_attempted": true,
+  "transactions": [
+    {
+      "action": "deploy",
+      "tx_hash": "0xa349c1e7f468cdffc3f17017ce4d471d539aa080ea2a723e1bc2c11b76c0ed66"
+    }
+  ],
+  "principal": "0xbc088D9DDe64c68E389eF4e13b0Dc4c780f6587b",
+  "rpc_host": "sepolia.base.org",
+  "observed_chain_id": 84532,
+  "principal_balance_wei": "100000000000000",
+  "gas_price_wei": "6000000",
+  "conservative_required_balance_wei": "18000000000000",
+  "resumed": false,
+  "contract": "0xE575F0c576a6c4644d4833471b5bC7bA4FcA6d61",
+  "block_number": 60425856,
+  "block_hash": "0x8f837ae94eab460b93a6aa3959da645d703907c6e54be72d9a6bb9e88d477511",
+  "gas_used": 929588,
+  "confirmations": 2,
+  "compiler": "0.8.30+commit.73712a01.Emscripten.clang",
+  "source_sha256": "645b28ea6f9e55703b373a7277eec335b42a6ec8473507021e9b727e35a53e24",
+  "explorer_url": "https://sepolia.basescan.org/address/0xE575F0c576a6c4644d4833471b5bC7bA4FcA6d61",
+  "reason": "DEPLOYED",
+  "message": "Actual Base Sepolia deployment verified. Payment/revocation scenarios must still be run separately."
+}
