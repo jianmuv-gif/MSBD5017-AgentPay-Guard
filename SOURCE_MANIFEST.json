@@ -24,8 +24,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9760,
-      "sha256": "361ca7c9cf6f955518ac7af4fc430d2784ae865b625c896aa9d7bbf570533fa8"
+      "bytes": 9917,
+      "sha256": "6fda090783c99aea9778dd9fc8e9001bb2d493c79bb23d4fc88c1e2476433e81"
     },
     {
       "path": "agent.py",

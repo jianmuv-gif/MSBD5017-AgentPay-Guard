@@ -111,11 +111,11 @@ These commands create new identities locally. Keep `.runtime` private and never 
 
 ```sh
 python scripts/init_chain_identities.py
-python scripts/deploy_testnet.py
+python scripts/deploy_testnet.py --output output/runs/new-deployment.json
 # Only after checking the preflight and funding the reported test addresses:
-python scripts/deploy_testnet.py --broadcast
-python scripts/demo_chain.py --testnet --broadcast
-python scripts/benchmark_chain_revocation.py --testnet --broadcast --samples 5
+python scripts/deploy_testnet.py --broadcast --output output/runs/new-deployment.json
+python scripts/demo_chain.py --testnet --broadcast --output output/runs/new-demo.json
+python scripts/benchmark_chain_revocation.py --testnet --broadcast --samples 5 --output output/runs/new-benchmark.json
 ```
 
 The explicit `--broadcast` commands send public test transactions; they are optional for local assessment. Signing is restricted to chain ID **84532**, not mainnet. Do not infer possession of a private key from the historical public addresses in the evidence. Deployment checkpoints permit recovery of the same deployment transaction after a timeout.
